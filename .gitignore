@@ -1,0 +1,9 @@
+﻿# Local credentials and environment configuration
+.env
+**/.env
+
+# Python build artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
